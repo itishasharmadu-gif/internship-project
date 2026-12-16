@@ -1,0 +1,12 @@
+# TCS Financial Data Sources Used (FY2021-22 to H1 FY2026-27)
+1. TCS Integrated Annual Report FY2025-26 (Year ended March 31, 2026):
+   - Consolidated Revenue: ₹2,67,021 Crore ($30,017 Mn)
+   - Operating Income (excl. one-offs): ₹66,838 Crore (25.0% Operating Margin)
+   - Reported Net Profit: ₹49,210 Crore (Adj. Net Profit: ₹52,820 Crore)
+   - Total Contract Value (TCV): $40.7 Billion | Annualized AI Revenue (Q4 FY26): $2.3 Billion
+2. TCS Q2 FY2026-27 Financial Results (Quarter ended September 30, 2026):
+   - Q2 FY27 Consolidated Revenue: ₹73,188 Crore (+11.2% YoY) | $7,642 Mn
+   - Q2 FY27 Operating Margin: 24.0% | Net Profit: ₹13,884 Crore ($1,450 Mn)
+   - Annualized AI Revenue: $3.1 Billion (>10% of total revenue)
+   - Q2 TCV Deal Wins: $9.6 Billion | Headcount: 598,056 | Interim Dividend: ₹12/share
+3. Market Price Reference (December 2026): ₹2,546 per share (Market Cap ~₹9.21 Lakh Crore).
